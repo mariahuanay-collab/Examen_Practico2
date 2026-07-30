@@ -1,0 +1,75 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+    font-family:Arial, Helvetica, sans-serif;
+}
+
+.wrapper{
+    width:1024px;
+    margin:50px auto;
+}
+
+/* -------- COLUMNA IZQUIERDA -------- */
+
+.columnaIzq{
+    width:204px;
+    float:left;
+    padding-top:20px;
+}
+
+.logo{
+    width:145px;
+    display:block;
+    margin:30px auto 20px auto;
+}
+
+.menu{
+    list-style:none;
+    border-top:1px solid #000;
+    margin-top:25px;
+    margin-left:20px;
+    text-align:center;
+}
+
+.menu li a{
+    display:block;
+    padding:10px;
+    text-decoration:none;
+    color:#000;
+}
+
+.menu li a:hover{
+    background:gray;
+    color:#fff;
+}
+
+/* -------- COLUMNA DERECHA -------- */
+
+.columnaDch{
+    width:779px;
+    height:500px;
+    float:left;
+    border-left:1px solid gray;
+    padding:15px 15px 15px 25px;
+    color:SlateGray;
+    text-align:justify;
+    font-family:"Times New Roman", serif;
+}
+
+.columnaDch h1{
+    font-family:"Times New Roman", serif;
+    font-size:26px;
+    font-weight:bold;
+    color:SlateGray;
+    margin-bottom:20px;
+}
+
+.columnaDch p{
+    font-size:15px;
+    line-height:28px;
+    margin-bottom:20px;
+}
